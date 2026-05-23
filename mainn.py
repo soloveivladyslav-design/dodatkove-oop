@@ -1,0 +1,20 @@
+from user import User
+from admin import Admin
+print("--- Завдання A ---")
+user1 = User("Олександр", "Петров", "alex@example.com", 25)
+user2 = User("Марія", "Іванова", "maria@example.com", 30)
+user3 = User("Іван", "Сидоров", "ivan@example.com", 22)
+for u in (user1, user2, user3):
+    u.describe_user()
+    u.greeting_user()
+print("\n--- Завдання B ---")
+test_user = User("Анна", "Коваль", "anna@example.com", 28)
+test_user.increment_login_attempts()
+test_user.increment_login_attempts()
+test_user.increment_login_attempts()
+print(f"Значення login_attempts після збільшення: {test_user.login_attempts}")
+test_user.reset_login_attempts()
+print(f"Значення login_attempts після обнулення: {test_user.login_attempts}")
+print("\n--- Завдання E (включає C та D) ---")
+admin = Admin("Віктор", "Керівник", "admin@example.com", 40)
+admin.priv.show_privileges()
